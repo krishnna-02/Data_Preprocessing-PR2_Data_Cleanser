@@ -87,7 +87,7 @@ MICE estimates each missing value from the other numeric columns, and it kept th
 3. Open `PR2_Data_Cleanser.ipynb` and run all cells.
 
 ## 🎥 Project Explanation
-[Watch the video](PASTE_VIDEO_LINK_HERE)
+[Watch the video](https://drive.google.com/file/d/1J_2sI1T5adBXxS6pDHgH1pq8kg4ffFeB/view?usp=drive_link)
 
 ---
 <div align="center">
