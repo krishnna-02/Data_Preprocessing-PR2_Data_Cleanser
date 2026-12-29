@@ -67,20 +67,6 @@ MICE estimates each missing value from the other numeric columns, and it kept th
 | Cholesterol | 499.9 | 265.48 | 42.63 | 29.53 |
 | Glucose | 388.7 | 134.25 | 40.94 | 14.64 |
 
-## 🖼️ Screenshots
-
-### Outliers: Before vs After
-![Outlier Boxplot](screenshots/outlier_boxplot.png)
-
-### Missing Value Summary
-![Missing Values](screenshots/missing_values.png)
-
-### Z-Score Result
-![Z-Score](screenshots/zscore.png)
-
-### Final Dataset Check
-![Final Check](screenshots/final_check.png)
-
 ## 📝 Key Takeaways
 - **Imputation:** MICE was chosen for the final data because it uses relationships between columns.
 - **Outliers:** Winsorization kept all 500 patients, while Z-score removal lost 46.
